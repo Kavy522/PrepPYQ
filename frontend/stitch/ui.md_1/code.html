@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PYQ10 Splash Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --primary-color: #4355B9;
+            --text-grey: #757575;
+            --bg-color: #FFFFFF;
+        }
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-[var(--bg-color)] relative">
+<div class="flex flex-col items-center justify-center space-y-4">
+<div class="text-[var(--primary-color)] mb-2">
+<span class="material-symbols-outlined text-[96px] font-variation-settings-'FILL'1,'wght'700">
+                menu_book
+            </span>
+</div>
+<h1 class="text-[32px] font-[800] text-[var(--primary-color)] tracking-tight m-0">
+            PYQ10
+        </h1>
+<p class="text-[14px] font-medium text-[var(--text-grey)] m-0">
+            Class 10 Board PYQ Practice
+        </p>
+</div>
+<div class="absolute bottom-12 w-full flex justify-center">
+<div class="w-1/3 h-1 bg-gray-100 rounded-full overflow-hidden">
+<div class="h-full bg-[var(--primary-color)] w-1/3 rounded-full animate-pulse"></div>
+</div>
+</div>
+
+</body></html>

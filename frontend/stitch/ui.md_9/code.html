@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Active Test Simulation</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+        :root {
+            --md-sys-color-primary: #4355B9;
+            --md-sys-color-on-primary: #FFFFFF;
+            --md-sys-color-primary-container: #DEE0FF;
+            --md-sys-color-on-primary-container: #00105A;
+            --md-sys-color-secondary: #5A5D72;
+            --md-sys-color-secondary-container: #DFE1F9;
+            --md-sys-color-tertiary: #76546F;
+            --md-sys-color-error: #BA1A1A;
+            --md-sys-color-surface: #F9F9FC;
+            --md-sys-color-surface-variant: #E3E1EC;
+            --md-sys-color-outline: #767680;
+            --md-sys-color-on-surface: #1B1B1F;
+            --md-sys-color-on-surface-variant: #45464F;--status-answered: #1B873F;
+            --status-review: #2196F3;
+            --status-visited: #F59E0B;
+            --status-not-visited: #FFFFFF;
+        }
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: var(--md-sys-color-surface);
+            color: var(--md-sys-color-on-surface);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .math-text {
+            font-family: 'Times New Roman', serif;
+            font-style: italic;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased h-screen flex flex-col overflow-hidden bg-[#F2F5FA]">
+<header class="bg-[#4355B9] text-white pt-12 pb-2 px-4 shadow-md z-20 shrink-0">
+<div class="flex items-center justify-between mb-4">
+<button class="material-symbols-outlined p-2 rounded-full hover:bg-white/10 active:bg-white/20 transition-colors">
+                grid_view
+            </button>
+<h1 class="text-lg font-bold tracking-wide">Mathematics Test</h1>
+<div class="flex items-center gap-2 bg-white/20 px-3 py-1.5 rounded-full backdrop-blur-sm">
+<span class="material-symbols-outlined text-[18px]">timer</span>
+<span class="font-mono font-bold text-sm tracking-widest">02:34:18</span>
+</div>
+</div>
+<div class="flex overflow-x-auto no-scrollbar gap-6 mt-2 border-b border-white/20">
+<button class="pb-2 border-b-2 border-white font-bold text-sm whitespace-nowrap px-1">
+                Section A: MCQ (25)
+            </button>
+<button class="pb-2 border-b-2 border-transparent text-white/70 font-medium text-sm whitespace-nowrap px-1 hover:text-white transition-colors">
+                Section B: Short Ans (10)
+            </button>
+<button class="pb-2 border-b-2 border-transparent text-white/70 font-medium text-sm whitespace-nowrap px-1 hover:text-white transition-colors">
+                Section C: Long Ans (5)
+            </button>
+</div>
+</header>
+<main class="flex-1 flex flex-col relative overflow-hidden">
+<div class="bg-white border-b border-[#E3E1EC] px-4 py-3 flex flex-col gap-3 shrink-0 shadow-sm z-10">
+<div class="flex items-center justify-between">
+<button class="w-8 h-8 rounded-full border border-[#767680] flex items-center justify-center hover:bg-[#F4F6FF]">
+<span class="material-symbols-outlined text-[#45464F]">chevron_left</span>
+</button>
+<span class="font-bold text-[#1B1B1F]">Q 12 <span class="text-[#767680] font-normal">/ 40</span></span>
+<button class="w-8 h-8 rounded-full border border-[#767680] flex items-center justify-center hover:bg-[#F4F6FF]">
+<span class="material-symbols-outlined text-[#45464F]">chevron_right</span>
+</button>
+</div>
+<div class="flex items-center justify-center gap-1.5 overflow-x-auto no-scrollbar py-1">
+<div class="w-2 h-2 rounded-full bg-[#1B873F]"></div> 
+<div class="w-2 h-2 rounded-full bg-[#1B873F]"></div>
+<div class="w-2 h-2 rounded-full bg-[#1B873F]"></div>
+<div class="w-6 h-2 rounded-full bg-[#4355B9]"></div>
+<div class="w-2 h-2 rounded-full bg-[#E0E0E0]"></div> 
+<div class="w-2 h-2 rounded-full bg-[#2196F3]"></div> 
+<div class="w-2 h-2 rounded-full bg-[#E0E0E0]"></div>
+</div>
+<div class="flex justify-center gap-4 text-[10px] text-[#767680]">
+<div class="flex items-center gap-1"><div class="w-2 h-2 rounded-full bg-[#1B873F]"></div>Answered</div>
+<div class="flex items-center gap-1"><div class="w-2 h-2 rounded-full bg-[#2196F3]"></div>Review</div>
+<div class="flex items-center gap-1"><div class="w-2 h-2 rounded-full bg-[#E0E0E0]"></div>Skipped</div>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto p-4 pb-24">
+<div class="bg-white rounded-[16px] shadow-sm p-5 border border-[#E3E1EC]">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-[#DEE0FF] text-[#00105A] text-xs font-bold px-2.5 py-1 rounded-md">Question 12</span>
+<span class="bg-[#F2F5FA] text-[#45464F] text-xs font-semibold px-2.5 py-1 rounded-md border border-[#E3E1EC]">1 Mark</span>
+</div>
+<p class="text-[16px] text-[#1B1B1F] leading-relaxed mb-6 font-medium">
+                    Solve the following: Find the zeroes of the polynomial <span class="math-text">2x² + 7x + 3</span> and verify the relationship between zeroes and coefficients.
+                </p>
+<div class="space-y-3">
+<button class="w-full text-left flex items-center p-0 rounded-xl border border-[#767680] overflow-hidden hover:bg-[#F4F6FF] active:bg-[#DEE0FF] transition-colors group bg-white">
+<div class="w-12 self-stretch flex items-center justify-center border-r border-[#767680] bg-[#F9F9FC] text-[#45464F] font-bold group-hover:bg-[#E3E1EC]">A</div>
+<div class="px-4 py-3 text-sm font-medium text-[#1B1B1F]"><span class="math-text">-3, -1/2</span></div>
+</button>
+<button class="w-full text-left flex items-center p-0 rounded-xl border border-[#4355B9] bg-[#F2F5FA] overflow-hidden relative">
+<div class="w-12 self-stretch flex items-center justify-center border-r border-[#4355B9] bg-[#DEE0FF] text-[#00105A] font-bold">B</div>
+<div class="px-4 py-3 text-sm font-medium text-[#00105A] flex-1"><span class="math-text">3, 1/2</span></div>
+<span class="material-symbols-outlined text-[#4355B9] absolute right-3">check_circle</span>
+</button>
+<button class="w-full text-left flex items-center p-0 rounded-xl border border-[#767680] overflow-hidden hover:bg-[#F4F6FF] active:bg-[#DEE0FF] transition-colors group bg-white">
+<div class="w-12 self-stretch flex items-center justify-center border-r border-[#767680] bg-[#F9F9FC] text-[#45464F] font-bold group-hover:bg-[#E3E1EC]">C</div>
+<div class="px-4 py-3 text-sm font-medium text-[#1B1B1F]"><span class="math-text">-3, 1/2</span></div>
+</button>
+<button class="w-full text-left flex items-center p-0 rounded-xl border border-[#767680] overflow-hidden hover:bg-[#F4F6FF] active:bg-[#DEE0FF] transition-colors group bg-white">
+<div class="w-12 self-stretch flex items-center justify-center border-r border-[#767680] bg-[#F9F9FC] text-[#45464F] font-bold group-hover:bg-[#E3E1EC]">D</div>
+<div class="px-4 py-3 text-sm font-medium text-[#1B1B1F]"><span class="math-text">3, -1/2</span></div>
+</button>
+</div>
+<div class="mt-6 flex justify-center">
+<button class="text-[#4355B9] text-sm font-bold flex items-center gap-2 px-4 py-2 rounded-full hover:bg-[#DEE0FF]/30 transition-colors">
+<span class="material-symbols-outlined text-[18px]">bookmark_border</span>
+                        Mark for Review
+                    </button>
+</div>
+</div>
+<div class="h-8"></div>
+</div>
+<div class="absolute bottom-0 left-0 right-0 bg-white border-t border-[#E3E1EC] p-4 flex items-center justify-between shadow-[0_-4px_16px_rgba(0,0,0,0.05)] z-30 pb-8">
+<button class="flex items-center gap-2 text-[#45464F] font-bold text-sm px-2 py-2 rounded-lg hover:bg-[#F2F5FA]">
+<span class="material-symbols-outlined text-[20px]">arrow_back</span>
+                Previous
+            </button>
+<button class="px-4 py-2.5 rounded-xl border border-[#BA1A1A] text-[#BA1A1A] font-bold text-sm hover:bg-[#FFEBEE] transition-colors">
+                Submit Test
+            </button>
+<button class="flex items-center gap-2 bg-[#4355B9] text-white font-bold text-sm px-5 py-3 rounded-xl shadow-md hover:bg-[#344498] transition-colors">
+                Next
+                <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</main>
+
+</body></html>

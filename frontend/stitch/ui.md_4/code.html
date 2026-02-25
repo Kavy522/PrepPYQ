@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Student Home Dashboard</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --md-sys-color-primary: #4355B9;
+            --md-sys-color-on-primary: #FFFFFF;
+            --md-sys-color-primary-container: #DEE0FF;
+            --md-sys-color-on-primary-container: #00105C;
+            --md-sys-color-secondary: #5A5D72;
+            --md-sys-color-on-secondary: #FFFFFF;
+            --md-sys-color-surface: #FDFBFF;
+            --md-sys-color-on-surface: #1B1B1F;
+            --md-sys-color-surface-variant: #E3E1EC;
+            --md-sys-color-outline: #767680;
+            --math-blue: #1565C0;
+            --science-green: #2E7D32;
+            --social-orange: #E65100;
+            --english-purple: #6A1B9A;
+            --gradient-start: #4355B9;
+            --gradient-end: #7C4DFF;
+        }
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: #F8F9FA;
+        }
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1;
+        }.no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }.no-scrollbar {
+            -ms-overflow-style: none;scrollbar-width: none;}
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-gray-50 h-screen flex flex-col overflow-hidden max-w-md mx-auto shadow-2xl relative border-x border-gray-200">
+<header class="bg-[var(--md-sys-color-primary)] text-white pt-12 pb-4 px-4 flex justify-between items-center shadow-sm z-10 sticky top-0">
+<div class="w-10"></div> 
+<h1 class="text-[22px] font-extrabold tracking-tight">PYQ10</h1>
+<div class="w-10 flex justify-end">
+<div class="h-10 w-10 rounded-full bg-indigo-200 border-2 border-white overflow-hidden">
+<img alt="Profile" class="h-full w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV1TzAQ97o3wa1XJTLpSVubAC3PVO5CF16OFLrxxL__NX-P2uM-YmFtSRPFe6b8Zw8wA3fMmXjRysFrVlnAtcrOrysiPSeH_JO9wuJa88bdws0J0xR299amUiOGmWWuPWEdV6XnOZbVSY50_265ZqGNf2RZ0Dj9Rqx3fAPL467oPNmkpOgT0dEQLPyfqetTc1MvE5N9I3fNePbSPiATBZGuJUrfadSUiulYWIFPwF_lfDNdqN6K34Epp19n_6G9Zrjv4AL4olenAY"/>
+</div>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto no-scrollbar pb-24">
+<div class="p-4 space-y-6">
+<div class="w-full rounded-[16px] bg-gradient-to-br from-[var(--gradient-start)] to-[var(--gradient-end)] p-5 text-white shadow-md relative overflow-hidden">
+<div class="absolute -right-4 -top-4 w-24 h-24 bg-white opacity-10 rounded-full blur-xl"></div>
+<h2 class="text-[20px] font-bold mb-1">Good Morning, Arjun 👋</h2>
+<p class="text-indigo-100 text-sm font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] filled text-orange-400">local_fire_department</span>
+                    3-day streak 🔥 Keep it up!
+                </p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex flex-col justify-between h-[120px] bg-[var(--md-sys-color-primary)] rounded-[16px] p-4 text-left shadow-sm active:scale-95 transition-transform">
+<div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white mb-2">
+<span class="material-symbols-outlined filled">stadia_controller</span>
+</div>
+<div>
+<h3 class="text-white font-bold text-[16px] leading-tight">Quiz Mode</h3>
+<p class="text-indigo-200 text-[12px] mt-1">Anytime Practice</p>
+</div>
+</button>
+<button class="flex flex-col justify-between h-[120px] bg-[#5E35B1] rounded-[16px] p-4 text-left shadow-sm active:scale-95 transition-transform">
+<div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white mb-2">
+<span class="material-symbols-outlined filled">timer</span>
+</div>
+<div>
+<h3 class="text-white font-bold text-[16px] leading-tight">Test Mode</h3>
+<p class="text-purple-200 text-[12px] mt-1">Exam Simulation</p>
+</div>
+</button>
+</div>
+<div>
+<div class="flex justify-between items-center mb-3 px-1">
+<h3 class="text-[18px] font-bold text-gray-800">Subjects</h3>
+<a class="text-[var(--md-sys-color-primary)] text-sm font-bold hover:underline" href="#">Browse All</a>
+</div>
+<div class="flex gap-3 overflow-x-auto no-scrollbar pb-2 -mx-4 px-4">
+<button class="flex-shrink-0 w-[140px] h-[56px] bg-blue-50 border border-blue-100 rounded-full flex items-center px-4 gap-3 active:bg-blue-100 transition-colors">
+<div class="w-8 h-8 rounded-full bg-[var(--math-blue)] text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">calculate</span>
+</div>
+<span class="text-gray-800 font-bold text-sm">Maths</span>
+</button>
+<button class="flex-shrink-0 w-[140px] h-[56px] bg-green-50 border border-green-100 rounded-full flex items-center px-4 gap-3 active:bg-green-100 transition-colors">
+<div class="w-8 h-8 rounded-full bg-[var(--science-green)] text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">science</span>
+</div>
+<span class="text-gray-800 font-bold text-sm">Science</span>
+</button>
+<button class="flex-shrink-0 w-[140px] h-[56px] bg-orange-50 border border-orange-100 rounded-full flex items-center px-4 gap-3 active:bg-orange-100 transition-colors">
+<div class="w-8 h-8 rounded-full bg-[var(--social-orange)] text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">public</span>
+</div>
+<span class="text-gray-800 font-bold text-sm">SST</span>
+</button>
+<button class="flex-shrink-0 w-[140px] h-[56px] bg-purple-50 border border-purple-100 rounded-full flex items-center px-4 gap-3 active:bg-purple-100 transition-colors">
+<div class="w-8 h-8 rounded-full bg-[var(--english-purple)] text-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+</div>
+<span class="text-gray-800 font-bold text-sm">English</span>
+</button>
+</div>
+</div>
+<div class="bg-amber-50 border border-amber-100 rounded-[16px] p-4 flex items-center justify-between">
+<div class="flex items-start gap-3">
+<div class="w-10 h-10 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined filled text-[20px]">history</span>
+</div>
+<div>
+<p class="text-xs text-amber-800 font-semibold uppercase tracking-wide mb-0.5">Resume Quiz</p>
+<h4 class="text-gray-900 font-bold text-sm">Chapter 3 — Real Numbers</h4>
+<p class="text-gray-500 text-xs mt-0.5">Question 6/20</p>
+</div>
+</div>
+<button class="bg-[var(--science-green)] text-white text-xs font-bold py-2 px-4 rounded-full shadow-sm hover:shadow-md active:scale-95 transition-all">
+                    Resume
+                </button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-indigo-50 rounded-[16px] p-4">
+<p class="text-xs text-gray-500 font-semibold mb-1">Total Solved</p>
+<p class="text-2xl font-extrabold text-[var(--md-sys-color-primary)]">1,247</p>
+</div>
+<div class="bg-green-50 rounded-[16px] p-4">
+<p class="text-xs text-gray-500 font-semibold mb-1">Overall Accuracy</p>
+<p class="text-2xl font-extrabold text-[var(--science-green)]">72%</p>
+</div>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 w-full max-w-md bg-white border-t border-gray-100 px-6 py-3 flex justify-between items-center z-20 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)]">
+<button class="flex flex-col items-center gap-1 w-16">
+<div class="w-12 h-8 rounded-full bg-indigo-100 flex items-center justify-center">
+<span class="material-symbols-outlined filled text-[var(--md-sys-color-primary)]">home</span>
+</div>
+<span class="text-xs font-bold text-gray-900">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-16 group">
+<div class="w-12 h-8 rounded-full bg-transparent group-hover:bg-gray-50 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-gray-500 group-hover:text-gray-700">bar_chart</span>
+</div>
+<span class="text-xs font-medium text-gray-500 group-hover:text-gray-700">Progress</span>
+</button>
+<button class="flex flex-col items-center gap-1 w-16 group">
+<div class="w-12 h-8 rounded-full bg-transparent group-hover:bg-gray-50 flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined text-gray-500 group-hover:text-gray-700">settings</span>
+</div>
+<span class="text-xs font-medium text-gray-500 group-hover:text-gray-700">Settings</span>
+</button>
+</nav>
+
+</body></html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Onboarding - Practice Anytime</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --md-sys-color-primary: #4355B9;
+            --md-sys-color-on-primary: #FFFFFF;
+            --md-sys-color-primary-container: #DEE0FF;
+            --md-sys-color-on-primary-container: #00105C;
+            --md-sys-color-secondary: #5B5D72;
+            --md-sys-color-on-secondary: #FFFFFF;
+            --md-sys-color-secondary-container: #E0E1F9;
+            --md-sys-color-on-secondary-container: #181A2C;
+            --md-sys-color-surface: #FDFBFF;
+            --md-sys-color-on-surface: #1A1B21;
+            --md-sys-color-surface-variant: #E3E1EC;
+            --md-sys-color-on-surface-variant: #46464F;
+            --md-sys-color-outline: #777680;
+            --md-sys-color-background-top: #EFEFFC;--illustration-indigo: #4355B9;
+            --illustration-teal: #009688;
+        }
+        body {
+            font-family: 'Nunito', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--md-sys-color-background-top);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="h-screen w-full flex flex-col overflow-hidden relative">
+<div class="absolute top-12 right-6 z-10">
+<a class="text-[var(--md-sys-color-primary)] font-bold text-sm no-underline hover:opacity-80 transition-opacity" href="#">Skip</a>
+</div>
+<div class="h-[55%] w-full flex items-center justify-center relative p-8">
+<div class="w-full max-w-xs aspect-square relative">
+<div class="absolute top-0 right-0 w-32 h-32 bg-[var(--illustration-indigo)] opacity-10 rounded-full blur-xl transform translate-x-4 -translate-y-4"></div>
+<div class="absolute bottom-10 left-0 w-40 h-40 bg-[var(--illustration-teal)] opacity-10 rounded-full blur-xl transform -translate-x-4"></div>
+<svg class="w-full h-full drop-shadow-sm" fill="none" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#4355B9" height="12" opacity="0.8" rx="2" width="320" x="40" y="240"></rect>
+<rect fill="#4355B9" height="40" opacity="0.4" rx="2" width="20" x="60" y="252"></rect>
+<rect fill="#4355B9" height="40" opacity="0.4" rx="2" width="20" x="320" y="252"></rect>
+<path d="M200 140C220 140 235 155 235 175V240H165V175C165 155 180 140 200 140Z" fill="#E8EAF6"></path>
+<path d="M165 240H235V245H165V240Z" fill="#C5CAE9"></path>
+<path d="M200 140L165 175V240H235V175L200 140Z" fill="#4355B9"></path>
+<circle cx="200" cy="110" fill="#FFCCBC" r="35"></circle> 
+<path d="M190 120 Q200 130 210 120" stroke="#E64A19" stroke-linecap="round" stroke-width="2"></path> 
+<path d="M165 110C165 80 180 70 200 70C220 70 235 80 235 110C235 125 225 100 200 100C175 100 165 125 165 110Z" fill="#1A237E"></path>
+<path d="M165 180L130 220L150 230" stroke="#FFCCBC" stroke-linecap="round" stroke-width="14"></path>
+<path d="M235 180L270 220L250 230" stroke="#FFCCBC" stroke-linecap="round" stroke-width="14"></path>
+<path d="M130 220 L195 240 L260 220 L260 235 L195 255 L130 235 Z" fill="#009688"></path>
+<path d="M130 220 L195 240 L195 255 L130 235 Z" fill="#00796B"></path> 
+<rect fill="white" height="2" opacity="0.5" rx="1" transform="rotate(15 140 228)" width="50" x="140" y="228"></rect>
+<rect fill="#5C6BC0" height="15" rx="2" width="60" x="50" y="200"></rect>
+<rect fill="#E8EAF6" height="4" width="60" x="50" y="215"></rect> 
+<rect fill="#26A69A" height="15" rx="2" width="50" x="55" y="185"></rect>
+<rect fill="#E8EAF6" height="4" width="50" x="55" y="200"></rect> 
+<rect fill="#1A1B21" height="70" rx="4" transform="rotate(-10 300 190)" width="40" x="300" y="190"></rect>
+<rect fill="#E0F2F1" height="60" rx="2" transform="rotate(-10 300 190)" width="32" x="304" y="195"></rect>
+<circle cx="320" cy="225" fill="#4355B9" r="8" transform="rotate(-10 300 190)"></circle>
+<path d="M316 225H324" stroke="white" stroke-linecap="round" stroke-width="2" transform="rotate(-10 300 190)"></path>
+</svg>
+</div>
+</div>
+<div class="h-[45%] w-full bg-white rounded-t-[28px] shadow-lg flex flex-col px-8 pt-10 pb-8 justify-between z-20">
+<div class="flex flex-col gap-4">
+<h1 class="text-2xl font-bold text-[var(--md-sys-color-on-surface)] leading-tight">
+                Practice Anytime
+            </h1>
+<p class="text-base font-normal text-[var(--md-sys-color-on-surface-variant)] leading-relaxed">
+                Quiz yourself chapter-wise, anytime, with instant answers after every question.
+            </p>
+</div>
+<div class="flex flex-col gap-8 w-full">
+<div class="flex justify-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-[var(--md-sys-color-primary)]"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-[#E0E0E0]"></div>
+<div class="w-2.5 h-2.5 rounded-full bg-[#E0E0E0]"></div>
+</div>
+<button class="w-full h-[52px] bg-[var(--md-sys-color-primary)] text-[var(--md-sys-color-on-primary)] rounded-[14px] text-base font-bold flex items-center justify-center hover:shadow-md active:scale-[0.99] transition-all ripple">
+                Next
+            </button>
+</div>
+</div>
+<div class="absolute bottom-0 w-full h-1 bg-white z-30"></div>
+
+</body></html>

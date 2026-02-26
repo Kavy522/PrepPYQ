@@ -1,7 +1,0 @@
-# Google OAuth Configuration
-# Replace these values with your actual OAuth credentials
-spring.security.oauth2.client.registration.google.client-id=YOUR_GOOGLE_CLIENT_ID
-spring.security.oauth2.client.registration.google.client-secret=YOUR_GOOGLE_CLIENT_SECRET
-
-# Other application properties
-# Add your non-sensitive configuration here
